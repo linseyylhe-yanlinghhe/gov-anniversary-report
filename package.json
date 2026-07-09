@@ -1,0 +1,15 @@
+{
+  "name": "gov-anniversary-report",
+  "version": "1.0.0",
+  "description": "GOV 2026 二周年庆社区活动 · 实物礼品邮费申请报告 — 交互式Web应用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["GOV", "anniversary", "report", "logistics"],
+  "license": "MIT"
+}
